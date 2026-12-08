@@ -2,6 +2,11 @@
 
 Custom code for uses of statuspage.io on projects owned by the Government Digital Service.
 
+This is a fork of:
+- https://github.com/alphagov/statuspage-customisations
+
+This repo should be kept up to date with that repo.
+
 - [Local development](#local-development)
 - [Testing](#testing)
 - [Deployment](#deployment)
